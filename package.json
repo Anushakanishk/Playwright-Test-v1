@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -14,5 +13,10 @@
   },
   "dependencies": {
     "dotenv": "^18.0.10"
-  }
+  },
+  "scripts": {
+    "test:master:headed": "playwright test --grep @smoke --headed",
+    "test:sanity:debug": "playwright test --grep @regression"
+}
+
 }
