@@ -13,9 +13,9 @@ on:
         description: "Select test suite"
         type: choice
         options:
-          - test:smoke:headed
+          - test:smoke
           - test:regression:debug
-        default: "test:smoke:headed"
+        default: "test:smoke"
       browser:
         description: "Select browser"
         type: choice
@@ -57,7 +57,7 @@ jobs:
 
       - name: 🧪 Run Playwright Tests
         run: |
-          $suite = "${{ github.event.inputs.test_suite || 'test:smoke:headed' }}"
+          $suite = "${{ github.event.inputs.test_suite || 'test:smoke' }}"
           $browser = "${{ github.event.inputs.browser || 'chromium' }}"
           $mode = "${{ github.event.inputs.mode || 'headless' }}"
           $tag = $suite -replace 'test:', ''
