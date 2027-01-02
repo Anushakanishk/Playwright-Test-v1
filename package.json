@@ -17,7 +17,7 @@
     "dotenv": "^18.0.10"
   },
   "scripts": {
-    "test:master:headed": "playwright test --grep @smoke --headed",
-    "test:sanity:debug": "playwright test --grep @regression"
+    "test:smoke:headed": "playwright test --grep @smoke --headed",
+    "test:regression:debug": "playwright test --grep @regression"
   }
 }
