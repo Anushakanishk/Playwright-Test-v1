@@ -9,7 +9,9 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.66.1",
-    "@types/node": "^26.6.12"
+    "@types/node": "^26.6.12",
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.17.0"
   },
   "dependencies": {
     "dotenv": "^18.0.10"
@@ -17,6 +19,5 @@
   "scripts": {
     "test:master:headed": "playwright test --grep @smoke --headed",
     "test:sanity:debug": "playwright test --grep @regression"
-}
-
+  }
 }
